@@ -41,7 +41,7 @@ Bundled Java, one-click mod loaders, built-in Modrinth and CurseForge mod browse
 
 <!-- >>> PHOTO 1 <<<  Home screen. Save as docs/screenshots/01-home.png -->
 <p align="center">
-  <img src="docs/screenshots/01-home.png" alt="Oxide Launcher home screen" width="900">
+  <img width="1380" height="830" alt="Screenshot 2026-12-01 103713" src="https://github.com/user-attachments/assets/51e850d1-d499-479a-b3df-507f043e2254" />
 </p>
 
 ## Why Oxide?
@@ -66,7 +66,7 @@ Bundled Java, one-click mod loaders, built-in Modrinth and CurseForge mod browse
 
 <!-- >>> PHOTO 2 <<<  Version type pills + version list / Type dropdown open. Save as docs/screenshots/02-versions.png -->
 <p align="center">
-  <img src="docs/screenshots/02-versions.png" alt="Choosing a version and mod loader" width="760">
+  <img width="1380" height="832" alt="Screenshot 2026-12-01 110337" src="https://github.com/user-attachments/assets/820caed8-ecfe-4bad-ad85-7b18bf6845a1" />
 </p>
 
 ### Mod loaders
@@ -91,12 +91,12 @@ The Type dropdown only shows loaders that actually exist for the version you pic
 
 <!-- >>> PHOTO 3 <<<  Mods > Browse with a project selected. Save as docs/screenshots/03-mods-browse.png -->
 <p align="center">
-  <img src="docs/screenshots/03-mods-browse.png" alt="Mod browser" width="900">
+  <img width="1374" height="827" alt="Screenshot 2026-12-01 110521" src="https://github.com/user-attachments/assets/547ecb01-8892-4fe1-aee6-3e00219981ce" />
 </p>
 
 <!-- >>> PHOTO 4 <<<  The "Required mods" window. Save as docs/screenshots/04-required-mods.png -->
 <p align="center">
-  <img src="docs/screenshots/04-required-mods.png" alt="Required mods window" width="520">
+  <img width="1379" height="830" alt="Screenshot 2026-12-01 110705" src="https://github.com/user-attachments/assets/67466d72-d020-4161-9a19-512c82098efa" />
 </p>
 
 ### My mods
@@ -106,7 +106,7 @@ The Type dropdown only shows loaders that actually exist for the version you pic
 
 <!-- >>> PHOTO 5 <<<  Mods > My mods. Save as docs/screenshots/05-my-mods.png -->
 <p align="center">
-  <img src="docs/screenshots/05-my-mods.png" alt="My mods" width="900">
+  <img width="1917" height="988" alt="Screenshot 2026-12-01 110853" src="https://github.com/user-attachments/assets/e9662cfb-0239-4bd5-a2d3-e675ccabbb9b" />
 </p>
 
 ### Accounts
@@ -121,12 +121,12 @@ The Type dropdown only shows loaders that actually exist for the version you pic
 
 <!-- >>> PHOTO 6 <<<  Settings > Minecraft tab. Save as docs/screenshots/06-settings-mc.png -->
 <p align="center">
-  <img src="docs/screenshots/06-settings-mc.png" alt="Minecraft settings" width="760">
+  <img width="1917" height="991" alt="Screenshot 2026-12-01 111002" src="https://github.com/user-attachments/assets/563e7541-a3b3-4699-b6ee-57b77b5ff4c1" />
 </p>
 
 <!-- >>> PHOTO 7 <<<  Settings > Launcher tab. Save as docs/screenshots/07-settings-launcher.png -->
 <p align="center">
-  <img src="docs/screenshots/07-settings-launcher.png" alt="Launcher settings" width="760">
+  <img width="1917" height="998" alt="Screenshot 2026-12-01 111008" src="https://github.com/user-attachments/assets/a81d3965-8175-4eab-9a95-1a13d7267e3c" />
 </p>
 
 ## Screenshots
@@ -135,7 +135,7 @@ The Type dropdown only shows loaders that actually exist for the version you pic
 
 <!-- >>> PHOTO 8 <<<  Optional gallery image, or the installer welcome page. Save as docs/screenshots/08-installer.png -->
 <p align="center">
-  <img src="docs/screenshots/08-installer.png" alt="Windows installer" width="520">
+  <img width="797" height="611" alt="Screenshot 2026-12-01 103535" src="https://github.com/user-attachments/assets/aad2177c-d71d-4f63-a34c-9f7e135c835d" />
 </p>
 
 ## Requirements
